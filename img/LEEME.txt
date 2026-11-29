@@ -1,0 +1,5 @@
+Pon aquí las 3 imágenes hechas en Canva (descárgalas desde los enlaces del chat):
+  fondo_aguayo.jpg  → fondo neón de la app
+  dorso_carta.jpg   → reverso de todas las cartas
+  emblema.png       → olla neón en la pantalla Jugar
+Si no están, la app usa su propio diseño (no falla).

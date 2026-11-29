@@ -1,0 +1,5 @@
+Bot,2 jugadores (%),4 jugadores (%),6 jugadores (%)
+Aleatorio,9.7,2.1,1.4
+Heurístico (reglas fijas),49.8,26.4,16.4
+Q-Learning,57.1,29.4,22.2
+SARSA,60.1,26.3,21.4

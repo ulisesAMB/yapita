@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yapita · Q-Learning vs SARSA</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍲</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;800&family=Bungee&family=Bungee+Shade&family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/neon.css">
+</head>
+<body>
+
+  <section id="app" class="pantalla activa">
+    <div class="fondo-neon" aria-hidden="true"><i></i><i></i><i></i></div>
+    <nav class="nav">
+      <button class="nav-toggle" id="navToggle" title="Desplegar / plegar menú"><span></span><span></span><span></span></button>
+      <div class="nav-logo" id="navLogo"></div>
+      <div class="nav-sec">Aprendizaje</div>
+      <button class="nav-btn" data-tab="q"><span>🧠</span><b>Q-Learning</b></button>
+      <button class="nav-btn" data-tab="sarsa"><span>🧬</span><b>SARSA</b></button>
+      <div class="nav-sec">Juego y proyecto</div>
+      <button class="nav-btn" data-tab="jugar"><span>🎮</span><b>Jugar</b></button>
+      <button class="nav-btn" data-tab="bitacora"><span>📒</span><b>Bitácora</b></button>
+      <div class="nav-opc">
+        <label title="Música andina"><input type="checkbox" id="swMusica"> 🎵</label>
+        <label title="Efectos de sonido"><input type="checkbox" id="swEfectos" checked> 🔊</label>
+        <label title="Humor pícaro (+18)"><input type="checkbox" id="swPicaro" checked> 😏<small>+18</small></label>
+      </div>
+    </nav>
+    <main class="vistas">
+      <div class="vista" id="tab-q"></div>
+      <div class="vista" id="tab-sarsa"></div>
+      <div class="vista" id="tab-jugar"></div>
+      <div class="vista" id="tab-bitacora"></div>
+    </main>
+  </section>
+
+  <section id="juego" class="pantalla">
+    <header class="barra">
+      <button class="btn mini" id="btnSalir">← Volver</button>
+      <div class="turno-info" id="turnoInfo"></div>
+      <div class="fila">
+        <button class="btn mini" id="btnReglas2">📖 Reglas</button>
+        <button class="btn mini" id="btnCartas2">🃏 Cartas</button>
+        <button class="btn mini" id="btnIA2">🧠 IA</button>
+        <button class="btn mini verde" id="btnDatos">📊 Datos en vivo</button>
+      </div>
+    </header>
+
+    <div class="juego-cuerpo">
+
+      <div class="mesa-redonda" id="mesaR">
+        <div class="tablero"></div>
+        <div class="centro-mesa">
+          <div class="pila"><div class="carta dorso media" id="mazo"></div><span><b id="mazoN"></b> Mazo</span></div>
+          <div class="pila"><div id="descarte"></div><span><b id="descN"></b> Descarte</span></div>
+        </div>
+        <div class="aviso-objetivo" id="avisoObj"></div>
+      </div>
+
+      <aside class="drawer" id="drawer"></aside>
+      <aside class="lateral">
+        <div class="ayudante">
+          <div class="chef">👩‍🍳</div>
+          <div class="burbuja" id="ayuda"></div>
+        </div>
+        <div class="registro" id="registro"></div>
+      </aside>
+    </div>
+
+    <div class="zona-mano">
+      <div class="acciones" id="acciones"></div>
+      <div class="mano" id="mano"></div>
+    </div>
+  </section>
+
+  <div class="modal" id="modal"><div class="modal-caja" id="modalCaja"></div></div>
+  <div class="banner" id="banner"></div>
+  <div class="reacciones" id="reacciones"></div>
+  <div id="capaAnim"></div>
+  <canvas id="confeti"></canvas>
+
+  <script src="js/data.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/bot.js"></script>
+
+  <script src="ia/modelos/qlearning.js"></script>
+  <script src="ia/modelos/sarsa.js"></script>
+  <script src="js/rl.js"></script>
+  <script src="js/personajes.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/graficas.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
